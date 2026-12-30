@@ -1,0 +1,19 @@
+# Runtime
+numpy>=1.26
+scipy>=1.11
+sympy>=1.12
+matplotlib>=3.8
+pandas>=2.1
+ipywidgets>=8.1
+jupyterlab>=4.0
+ipykernel>=6.25
+mpmath>=1.3      # optional: high-precision reference values
+
+# Testing
+pytest>=7.4
+nbformat>=5.9
+nbclient>=0.8
+psutil>=5.9      # memory measurement in execution tests
+
+# The course's own helper package (src/computational_physics)
+-e .
